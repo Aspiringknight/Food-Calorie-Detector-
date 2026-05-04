@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Data & Models
+data/*
+!data/nutrition.csv
+model/food_model.pth
+model/*.png
+__MACOSX/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

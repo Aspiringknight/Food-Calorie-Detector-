@@ -1,0 +1,11 @@
+food_class,calories_kcal,protein_g,carbs_g,fats_g,fiber_g,serving_size
+chicken_curry,240,15,12,15,2,"1 cup (250g)"
+chicken_wings,290,19,0,22,0,"3 wings (100g)"
+fried_rice,238,5,32,10,1,"1 cup (200g)"
+grilled_salmon,208,20,0,13,0,"1 fillet (100g)"
+hamburger,295,17,24,17,1,"1 burger (200g)"
+ice_cream,207,4,24,11,1,"1 cup (132g)"
+pizza,266,11,33,10,2,"1 slice (107g)"
+ramen,436,11,53,20,2,"1 bowl (500g)"
+steak,271,25,0,19,0,"1 steak (100g)"
+sushi,304,9,44,8,3,"8 pieces (200g)"
